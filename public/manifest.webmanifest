@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "Strata Tetris Arcade",
+  "short_name": "Strata",
+  "description": "A falling-block game with seven modes, local records, and replays.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f6fa",
+  "theme_color": "#f5f6fa",
+  "icons": [
+    {
+      "src": "icons/strata-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/strata-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
